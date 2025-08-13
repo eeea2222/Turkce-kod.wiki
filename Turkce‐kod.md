@@ -1,0 +1,1 @@
+Turkce-kod wiki sayfasına hoş geldiniz! Türkçe-kod python ile yazılmış ve python dilini yorumlayarak türkçe söz dizimi ile kodlama yapmanıza olanak sağlaması için geliştirilmiştir. Hikayesi: Herhangi bir meslek liselinin canının sıkılıp kendi kodlama dilini aı toollarını doğru şekilde kullanarak kendi Türkçe söz dizimi ile çalışan kodlama dili yazması.
